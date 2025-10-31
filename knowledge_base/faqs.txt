@@ -1,0 +1,180 @@
+# Birdieffect Studios - Comprehensive FAQ Knowledge Base
+
+## COMPANY OVERVIEW
+
+### What does Birdieffect Studios do?
+Birdieffect Studios is a digital transformation and design agency specializing in AI-driven website revamps, Shopify optimization, and brand positioning. We help businesses identify hidden "revenue leaks" in their online presence—like friction points, poor SEO visibility, or weak user engagement—and fix them using a combination of analytics, automation, and creative design.
+
+### Who are your typical clients?
+We work primarily with eCommerce, B2B SaaS, fintech, and premium D2C brands. Our clients include founders, marketing teams, and growth-stage startups who want measurable results: higher conversions, improved engagement, and faster revenue growth.
+
+### How is your process different from a regular design agency?
+Unlike traditional web design firms that focus only on visuals, we start with data and business outcomes. Our process combines:
+- Advanced AI analytics to detect performance gaps
+- UX & content strategy aligned with your buyer journey
+- Design systems that enhance conversion and trust
+- Automation & personalization to sustain growth
+Every recommendation we make is backed by metrics—not opinion.
+
+## PROJECT SCOPE & DELIVERABLES
+
+### What's included in a Website & Messaging Audit?
+Our $2,000 audit includes:
+- Before/After site analysis and conversion mapping
+- Predictive heatmap and UX friction analysis
+- SEO keyword gap & content structure review
+- Messaging and CTA alignment recommendations
+You'll receive a visual report with actionable insights and a 90-day improvement roadmap.
+
+### What's the average cost of a full website revamp?
+A typical Birdieffect full revamp ranges from $9,000 to $14,000, depending on your website size, industry, and complexity. This covers:
+- Strategy & positioning
+- Copywriting & content optimization
+- Design & Shopify rebuild
+- Technical SEO and AI integrations
+We also offer modular packages so you can start small and scale up.
+
+### Do you offer ongoing support after launch?
+Yes. We offer maintenance retainers starting at $1,250/month, which include:
+- Quarterly updates and design refreshes
+- SEO performance monitoring
+- AI and analytics dashboard management
+- Growth campaigns and A/B testing
+Our retainers are flexible — you can upgrade or cancel anytime.
+
+### Can you redesign my Shopify store without changing my products or backend?
+Absolutely. We specialize in non-disruptive Shopify redesigns, meaning we upgrade your visual experience, layout, and page performance without touching your product data or inventory setup. You'll retain all your settings, apps, and customer history.
+
+## AI & TECHNOLOGY
+
+### What AI features can you add to my website?
+We offer a range of AI add-ons, including:
+- AI Chatbot Assistant for automated sales & support
+- AI Product Recommendation Engine to boost AOV
+- Predictive Analytics Dashboard for customer behavior insights
+- AI SEO Optimization for smarter content ranking
+- Workflow Automation for inventory & order management
+Each AI add-on is optional and tailored to your business model.
+
+### Do AI integrations replace human creativity?
+Not at all. We use AI to enhance human creativity, not replace it. Our designers, writers, and analysts use AI tools to speed up research, content optimization, and testing—so we can spend more time perfecting storytelling, aesthetics, and strategy.
+
+### How do you measure results from AI enhancements?
+We track performance through Shopify analytics, GA4, and AI dashboards measuring:
+- Revenue per visitor (RPV)
+- Conversion rate uplift
+- Customer retention rate
+- Average order value (AOV)
+- Engagement time and bounce rate reduction
+You receive a visual report every 30 days with clear ROI metrics.
+
+## PROCESS & COLLABORATION
+
+### How long does a project take?
+A standard website revamp takes 6–8 weeks:
+- Discovery & Audit (Week 1)
+- Strategy & Copywriting (Weeks 2–3)
+- Design & Development (Weeks 4–6)
+- QA, Testing & Launch (Week 7)
+- Analytics Reporting (Week 8)
+Complex or multi-store projects may take longer.
+
+### How do we collaborate during the project?
+We use Notion, Slack, and Figma for collaboration. You'll have a shared project board to track milestones, deliverables, and progress updates. Weekly check-ins ensure transparency and quick feedback cycles.
+
+### What do you need from us to start?
+We'll need:
+- Access to your current website and analytics
+- Brand guidelines or visual preferences
+- Your business goals (e.g., more conversions, better storytelling, etc.)
+- Any existing content, testimonials, or imagery
+We handle everything else — from ideation to deployment.
+
+## PAYMENTS & CONTRACTS
+
+### How do your payments work?
+We split payments into milestones:
+- 40% upfront (to begin)
+- 40% mid-project (after design approval)
+- 20% before final delivery
+For retainers, invoices are monthly and flexible.
+
+### Do you offer refunds or satisfaction guarantees?
+Yes — if you're not satisfied with our initial audit or design direction, you can request a full refund of your deposit within 10 days of project start. For completed projects, we offer two rounds of revisions to ensure alignment with your vision.
+
+### Are you available for international clients?
+Yes. We work with global brands across the US, UK, EU, and Asia. All meetings are done virtually, and deliverables are shared via cloud-based platforms. Payments can be made securely via Stripe, Wise, or PayPal.
+
+## COMPLIANCE & SECURITY
+
+### Are your solutions compliant with Shopify and vape industry regulations?
+Yes. We ensure:
+- Age verification setup (21+ for US)
+- Geo-restricted checkout (per local shipping laws)
+- Legal disclaimers for regulated products
+- ADA/WCAG accessibility compliance
+We also collaborate with compliance experts for niche industries.
+
+### How secure are AI and analytics integrations?
+All integrations are encrypted and comply with GDPR and CCPA standards. We never store or share customer data without consent. Our AI tools only analyze anonymized behavioral data to improve performance.
+
+## ONGOING RELATIONSHIP
+
+### What happens after the project ends?
+After launch, you can:
+- Continue under a maintenance retainer, or
+- Request a quarterly audit & performance review
+We also offer a Growth Partnership Plan where we act as your part-time digital strategy team.
+
+### How can I get started?
+Simply contact us via our website form or email hello@birdieffect.com. We'll schedule a free 30-minute consultation to understand your goals and prepare a custom strategy proposal within 48 hours.
+
+## SERVICES PRICING SUMMARY
+
+### Website & Messaging Audit
+Price: $2,000
+Duration: 1-2 weeks
+Includes: Site analysis, conversion mapping, heatmap analysis, SEO review, messaging recommendations, 90-day roadmap
+
+### Full Website Revamp
+Price: $9,000-$14,000
+Duration: 6-8 weeks
+Includes: Strategy, positioning, copywriting, design, Shopify rebuild, technical SEO, AI integrations
+
+### Maintenance Retainer
+Price: Starting at $1,250/month
+Includes: Quarterly updates, SEO monitoring, AI dashboard management, growth campaigns, A/B testing
+
+### AI Add-ons
+Price: Custom pricing based on features
+Options: Chatbot assistant, product recommendation engine, predictive analytics, AI SEO, workflow automation
+
+## TARGET INDUSTRIES
+
+We specialize in:
+- eCommerce stores (Shopify, WooCommerce)
+- B2B SaaS companies
+- Fintech startups and platforms
+- Premium D2C brands
+- Regulated industries (vape, CBD, supplements)
+- Healthcare and wellness brands
+- Professional services
+
+## KEY DIFFERENTIATORS
+
+What makes Birdieffect Studios unique:
+- Data-driven approach backed by metrics, not opinions
+- AI-powered analytics to detect revenue leaks
+- Non-disruptive Shopify redesigns
+- Compliance expertise for regulated industries
+- Flexible payment milestones
+- International client support
+- Satisfaction guarantee with refund policy
+- Ongoing partnership options
+
+## CONTACT INFORMATION
+
+Email: hello@birdieffect.com
+Website: www.birdieffect.com
+Consultation: Free 30-minute strategy call
+Response Time: Custom proposal within 48 hours
